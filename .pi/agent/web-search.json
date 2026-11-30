@@ -2,13 +2,13 @@
   "provider": "tinyfish",
   "tinyfishApiKey": "",
 
-  "webSearch": {
-    "allowedProviders": ["tinyfish"],
-    "enabled": true
-  },
-
   "fetchRouting": {
     "allowRemoteHostedProviders": true,
     "providers": ["tinyfish"]
+  },
+
+  "webSearch": {
+    "allowedProviders": ["tinyfish"],
+    "enabled": true
   }
 }
