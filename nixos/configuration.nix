@@ -61,8 +61,8 @@
     imagemagick img2pdf
     libarchive
     mediainfo
-    ncdu neovim nnn
-    poppler-utils
+    ncdu neovim nnn nodejs-slim
+    poppler-utils python3
     ripgrep rsync
     yt-dlp
   ];
