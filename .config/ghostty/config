@@ -1,4 +1,4 @@
-font-family = "JetBrainsMono Nerd Font"
+font-family = "Geist Mono"
 font-size = 12
 gtk-single-instance = true
 theme = Catppuccin Mocha
