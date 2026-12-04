@@ -11,7 +11,6 @@
   };
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme
-    btop
     ddcutil
     ghostty grim
     jay
