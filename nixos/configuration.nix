@@ -156,5 +156,6 @@
 
   zramSwap.algorithm = "lz4";
   zramSwap.enable = true;
+  zramSwap.memoryMax = 4 * 1024 * 1024 * 1024;
   zramSwap.memoryPercent = 50;
 }
