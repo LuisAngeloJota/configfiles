@@ -67,19 +67,20 @@
     yt-dlp
   ];
 
-  fonts.fontconfig.defaultFonts.sansSerif = [
-    "Inter"
-  ];
-  fonts.fontconfig.defaultFonts.serif = [
-    "Noto Serif"
+  fonts.fontconfig.defaultFonts.emoji = [
+    "Noto Color Emoji"
   ];
   fonts.fontconfig.defaultFonts.monospace = [
-    "Noto Sans Mono"
+    "Geist Mono"
+  ];
+  fonts.fontconfig.defaultFonts.sansSerif = [
+    "Geist"
+  ];
+  fonts.fontconfig.defaultFonts.serif = [
+    "Geist Serif"
   ];
   fonts.packages = with pkgs; [
-    font-awesome
-    inter
-    nerd-fonts.jetbrains-mono
+    geist-font
     noto-fonts
     noto-fonts-cjk-sans
     noto-fonts-cjk-serif
