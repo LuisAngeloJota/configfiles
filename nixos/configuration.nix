@@ -7,13 +7,14 @@
     ./compositor.nix
     #./gaming.nix
     #./idevice-tools.nix
+    #./incus.nix
     #./lanzaboote.nix
     #./nvidia.nix
     ./obs.nix
     #./sunshine.nix
     ./thunar.nix
     ./uxplay.nix
-    ./virt-manager.nix
+    #./virt-manager.nix
     #./wireguard.nix
   ];
   # update system state version
