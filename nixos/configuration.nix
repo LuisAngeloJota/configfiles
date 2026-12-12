@@ -17,7 +17,6 @@
     #./virt-manager.nix
     #./wireguard.nix
   ];
-  # update system state version
   system.stateVersion = "";
   nix.settings.auto-optimise-store = true;
   nix.settings.experimental-features = [
@@ -37,7 +36,7 @@
     "mitigations=off"
   ];
   boot.kernel.sysctl = {
-    "vm.swappiness" = 200;
+    "vm.swappiness" = 0;
     "vm.page-cluster" = 0;
   };
 
@@ -94,7 +93,6 @@
   i18n.defaultLocale = "en_US.UTF-8";
 
   networking.firewall.enable = false;
-  # update hostname
   networking.hostName = "";
   networking.nameservers = [
     "76.76.2.11#x-oisd.freedns.controld.com"
