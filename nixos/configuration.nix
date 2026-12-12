@@ -30,15 +30,8 @@
   ];
   nixpkgs.config.allowUnfree = true;
 
-  boot.extraModulePackages = with config.boot.kernelPackages; [
-    v4l2loopback
-  ];
-
   boot.initrd.systemd.network.wait-online.enable = false;
 
-  boot.kernelModules = [
-    "v4l2loopback"
-  ];
   boot.kernelPackages = pkgs.linuxPackages_zen;
   boot.kernelParams = [
     "mitigations=off"
