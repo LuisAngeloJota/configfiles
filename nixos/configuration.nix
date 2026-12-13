@@ -119,7 +119,6 @@
   services.pipewire.enable = true;
   services.pipewire.pulse.enable = true;
   services.power-profiles-daemon.enable = true;
-  services.printing.enable = true;
   services.resolved.settings.Resolve.DNSOverTLS = "true";
   services.resolved.settings.Resolve.DNSSEC = "false";
   services.resolved.settings.Resolve.Domains = [
