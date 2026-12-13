@@ -37,6 +37,8 @@
       vt = 1;
     };
   };
+  services.printing.enable = true;
+
   security.wrappers.jay = {
     source = "${pkgs.jay}/bin/jay";
     capabilities = "cap_sys_nice=p";
