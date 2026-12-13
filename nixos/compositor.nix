@@ -22,7 +22,6 @@
     wiremix wl-clipboard
   ];
 
-  programs.dconf.enable = true;
   programs.xwayland.enable = true;
 
   services.greetd.enable = true;
