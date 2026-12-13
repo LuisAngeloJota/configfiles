@@ -3,17 +3,17 @@
   imports = [
     ./hardware-configuration.nix
 
-    ./binaries.nix
-    ./compositor.nix
+    #./binaries.nix
+    #./compositor.nix
     #./gaming.nix
     #./idevice-tools.nix
     #./incus.nix
     #./lanzaboote.nix
     #./nvidia.nix
-    ./obs.nix
+    #./obs.nix
     #./sunshine.nix
-    ./thunar.nix
-    ./uxplay.nix
+    #./thunar.nix
+    #./uxplay.nix
     #./virt-manager.nix
     #./wireguard.nix
   ];
