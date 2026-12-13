@@ -49,6 +49,7 @@
 
   environment.systemPackages = with pkgs; [
     aria2
+    bottom
     fd ffmpeg file fzf
     git
     imagemagick img2pdf
@@ -56,7 +57,7 @@
     mediainfo
     ncdu neovim nnn nodejs-slim
     poppler-utils python3
-    ripgrep rsync
+    rclone ripgrep rsync
     yt-dlp
   ];
 
