@@ -1,10 +1,10 @@
 local waywall = require("waywall")
 local helpers = require("waywall.helpers")
 
-os.setenv("LD_PRELOAD", "/usr/lib/libmimalloc.so")
+os.setenv("LD_PRELOAD", "libmimalloc.so")
 
 local thin = "*-Caps_Lock"
-local tall = "*-Super_L"
+local tall = "*-Alt_R"
 local wide = "*-Tab"
 local toggle_ninbot = "*-MMB"
 local remapped = {
