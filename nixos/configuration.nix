@@ -37,7 +37,7 @@
     "mitigations=off"
   ];
   boot.kernel.sysctl = {
-    "vm.swappiness" = 0;
+    "vm.swappiness" = 10;
     "vm.page-cluster" = 0;
   };
 
