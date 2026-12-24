@@ -12,6 +12,7 @@
     #./nvidia.nix
     #./obs.nix
     #./sunshine.nix
+    #./tailscale.nix
     #./thunar.nix
     #./uxplay.nix
     #./virt-manager.nix
