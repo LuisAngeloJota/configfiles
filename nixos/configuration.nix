@@ -98,7 +98,7 @@
   networking.firewall.enable = false;
   networking.hostName = "";
   networking.nameservers = [
-    "76.76.2.11#x-oisd.freedns.controld.com"
+    "76.76.2.11"
   ];
   networking.nftables.enable = true;
   networking.timeServers = [
@@ -121,13 +121,12 @@
   services.pipewire.enable = true;
   services.pipewire.pulse.enable = true;
   services.power-profiles-daemon.enable = true;
-  services.resolved.settings.Resolve.DNSOverTLS = "true";
   services.resolved.settings.Resolve.DNSSEC = "false";
   services.resolved.settings.Resolve.Domains = [
     "~."
   ];
   services.resolved.settings.Resolve.FallbackDNS = [
-    "76.76.2.11#x-oisd.freedns.controld.com"
+    "76.76.2.11"
   ];
   services.resolved.enable = true;
 
