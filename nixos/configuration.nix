@@ -11,6 +11,7 @@
     #./lanzaboote.nix
     #./nvidia.nix
     #./obs.nix
+    #./podman.nix
     #./sunshine.nix
     #./tailscale.nix
     #./thunar.nix
